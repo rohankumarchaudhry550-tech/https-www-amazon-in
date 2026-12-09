@@ -1,13 +1,11 @@
 <!DOCTYPE html>
-<html lang="en-in" class="a-js a-ws" data-root="../../">
+<html lang="en-in" class="a-js a-ws">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title dir="ltr">ShopTrack Demo: Track Package - Delivery Status, Shipment Progress &amp; Updates</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23131921'/%3E%3Cpath d='M32 10L52 20.5V43.5L32 54L12 43.5V20.5L32 10Z' fill='%23232f3e' stroke='%23ff9900' stroke-width='3.2' stroke-linejoin='round'/%3E%3Cpath d='M12 20.5L32 31L52 20.5M32 31V54' fill='none' stroke='%23ff9900' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='48' cy='48' r='10' fill='%231c89e3'/%3E%3Cpath d='M43.5 48.2L46.7 51.4L52.8 44.8' fill='none' stroke='%23ffffff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
-  <link rel="shortcut icon" type="image/x-icon" href="../../favicon.ico?v=4">
-  <link rel="stylesheet" href="../../assets/shell.css">
-  <script defer src="../../assets/shell.js"></script>
+  <title dir="ltr">Amazon.in: Track Package - Delivery Status, Shipment Progress &amp; Updates</title>
+  <link rel="icon" type="image/x-icon" href="data:image/x-icon;base64,AAABAAMAMDAAAAEAIACoJQAANgAAACAgAAABACAAqBAAAN4lAAAQEAAAAQAgAGgEAACGNgAAKAAAADAAAABgAAAAAQAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABi/y8AY/+EAGL/xgBi//AAYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL/8ABi/8YAY/+EAGL/LwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAY/8fAGL/pABi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi/6QAWv8fAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABj/00AYv/wAGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv/wAGH/TAAAAAAAAAAAAAAAAAAAAAAAAAAAAGP/TQBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBh/0wAAAAAAAAAAAAAAAAAY/8fAGL/8ABi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//AAYP8gAAAAAAAAAAAAYv+kAGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv+kAAAAAABi/y8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL/LwBj/4QAYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGP/hABi/8YAYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL/xgBi//AAYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL/8ABi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//QIn//0CJ//+Asf//gLH//4Cx//9Aif//QIn//0CJ//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//4Cx//+Asf//v9j/////////////////////////////////////////////////////////////v9j//4Cx//9Aif//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//+Asf//////////////////////////////////////////////////////////////////////////////////////////////////v9j//4Cx//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//+Asf//gLH/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////gLH//wBi//8AYv//AGL//0CJ//+/2P//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//4Cx//////////////////////////////////+/2P//gLH//4Cx//9Aif//AGL//wBi//8AYv//AGL//wBi//8AYv//QIn//0CJ//9Aif//gLH//7/Y//+/2P///////////////////////7/Y//9Aif//AGL//wBi////////gLH//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//9Aif////////////////////////////+Asf//QIn//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//0CJ//+Asf//v9j/////////////gLH//wBi//+Asf///////4Cx//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//0CJ//////////////////+Asf//gLH//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//0CJ//+/2P///////0CJ//8AYv////////////8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//QIn/////////////v9j//4Cx//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//QIn//wBi//8AYv//v9j///////+Asf//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv////////////+Asf//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//4Cx//+Asf//QIn//0CJ//+Asf//v9j///////+Asf//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//+Asf//gLH//0CJ//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//4Cx//////////////////////////////////9Aif//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//QIn//4Cx//+/2P//gLH//4Cx//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//AAYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL/8ABi/8YAYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL/xgBj/4QAYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGP/hABi/y8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL/LwAAAAAAYv+kAGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv+kAAAAAAAAAAAAXf8eAGL/8ABi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//AAWv8fAAAAAAAAAAAAAAAAAGP/TQBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBh/0wAAAAAAAAAAAAAAAAAAAAAAAAAAABj/00AYv/wAGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv/wAGH/TAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAY/8fAGL/pABi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi/6QAWv8fAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABi/y8AY/+EAGL/xgBi//AAYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL/8ABi/8YAY/+EAGL/LwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPwAAAAAPwAA8AAAAAAPAADgAAAAAAcAAMAAAAAAAwAAgAAAAAABAACAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAQAAgAAAAAABAADAAAAAAAMAAOAAAAAABwAA8AAAAAAPAAD8AAAAAD8AACgAAAAgAAAAQAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAaP8WAGL/gABi/9AAYv/8AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//ABi/9AAYv+AAGj/FgAAAAAAAAAAAAAAAAAAAAAAAAAAAGD/WgBi//MAYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv/zAGD/WgAAAAAAAAAAAAAAAABg/1oAYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGD/WgAAAAAAaP8WAGL/8wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv/zAGT/FwBi/4AAYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv+AAGL/0ABi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi/9AAYv/8AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//ABi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//0CJ//9Aif//gLH//4Cx//+/2P//gLH//0CJ//9Aif//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//4Cx/////////////////////////////////////////////////////////////7/Y//9Aif//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//QIn//4Cx//////////////////////////////////+/2P//gLH//7/Y//+/2P//v9j///////////////////////+/2P//QIn//wBi//+Asf//gLH//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//4Cx//////////////////+Asf//gLH//0CJ//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//9Aif//v9j/////////////gLH//wBi////////QIn//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//+Asf///////4Cx//+Asf//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//0CJ//+/2P//QIn//4Cx//+Asf//AGL//wBi//8AYv//AGL//wBi//8AYv//gLH///////+Asf//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//QIn//0CJ//9Aif//v9j///////8AYv//AGL//wBi//8AYv//AGL//wBi//+Asf//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//+Asf//v9j/////////////gLH//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//wAYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv/8AGL/0ABi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi/9AAYv+AAGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL/gABo/xYAYv/zAGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//MAaP8WAAAAAABg/1oAYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGD/WgAAAAAAAAAAAAAAAABg/1oAYv/zAGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL/8wBg/1oAAAAAAAAAAAAAAAAAAAAAAAAAAABo/xYAYv+AAGL/0ABi//wAYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv/8AGL/0ABi/4AAaP8WAAAAAAAAAAAAAAAA4AAAB8AAAAOAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAABwAAAA+AAAAcoAAAAEAAAACAAAAABACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABi/2AAYv/WAGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi/9YAYv9gAAAAAABi/2AAYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi/2AAYv/WAGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv/WAGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//+Asf//v9j//7/Y//+/2P//v9j//0CJ//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//4Cx////////gLH//4Cx//+Asf//QIn//4Cx//+/2P//gLH//0CJ//9Aif//AGL//wBi//8AYv//QIn//7/Y//+Asf//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//+Asf//QIn//4Cx//8AYv//AGL//0CJ//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//QIn//4Cx//9Aif//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi/9YAYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi/9YAYv9gAGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv9gAAAAAABi/2AAYv/WAGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi//8AYv//AGL//wBi/9YAYv9gAAAAAIABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIABAAA=">
+  <link rel="shortcut icon" type="image/x-icon" href="../../favicon.ico?v=3">
   <style>
     * {
       box-sizing: border-box;
@@ -18,7 +16,7 @@
       padding: 0;
       background-color: #ffffff;
       color: #0f1111;
-      font-family: Arial, sans-serif;
+      font-family: "Amazon Ember", Arial, sans-serif;
       font-size: 14px;
       line-height: 20px;
       -webkit-font-smoothing: antialiased;
@@ -47,10 +45,10 @@
       display: none !important;
     }
 
-    /* ================= SHOPTRACK DESKTOP + MOBILE NAVBAR ================= */
+    /* ================= AMAZON DESKTOP + MOBILE NAVBAR ================= */
     #navbar-main {
       width: 100%;
-      font-family: Arial, sans-serif;
+      font-family: "Amazon Ember", Arial, sans-serif;
     }
 
     #nav-belt {
@@ -89,7 +87,7 @@
       display: inline-block;
       width: 97px;
       height: 30px;
-      background-image: none;
+      background-image: url("https://m.media-amazon.com/images/G/31/gno/sprites/nav-sprite-global-1x-reorg-privacy._CB546381437_.png");
       background-position: -10px -51px;
       background-repeat: no-repeat;
       margin-top: 6px;
@@ -106,7 +104,7 @@
     #nav-packard-glow-loc-icon {
       width: 15px;
       height: 18px;
-      background-image: none;
+      background-image: url("https://m.media-amazon.com/images/G/31/gno/sprites/nav-sprite-global-1x-reorg-privacy._CB546381437_.png");
       background-position: -71px -378px;
       background-repeat: no-repeat;
       margin-top: 8px;
@@ -201,7 +199,7 @@
       height: 100%;
       border: none;
       background-color: transparent;
-      background-image: none;
+      background-image: url("https://m.media-amazon.com/images/G/31/gno/sprites/nav-sprite-global-1x-reorg-privacy._CB546381437_.png");
       background-position: 2px -280px;
       background-repeat: no-repeat;
       cursor: pointer;
@@ -263,7 +261,7 @@
       display: block;
       width: 38px;
       height: 26px;
-      background-image: none;
+      background-image: url("https://m.media-amazon.com/images/G/31/gno/sprites/nav-sprite-global-1x-reorg-privacy._CB546381437_.png");
       background-position: -10px -340px;
       background-repeat: no-repeat;
       margin-top: 2px;
@@ -306,7 +304,7 @@
       display: inline-block;
       width: 17px;
       height: 14px;
-      background-image: none;
+      background-image: url("https://m.media-amazon.com/images/G/31/gno/sprites/nav-sprite-global-1x-reorg-privacy._CB546381437_.png");
       background-position: -172px -255px;
       background-repeat: no-repeat;
     }
@@ -342,7 +340,7 @@
       font-weight: 500;
     }
 
-    /* Mobile Header (hidden on desktop) */
+    /* Mobile-only Amazon Header (hidden on desktop) */
     #nav-mobile {
       display: none;
     }
@@ -803,7 +801,7 @@
     }
 
     .status-card .pt-status-milestones .pt-status-milestone .pt-status-milestone-marker .pt-status-milestone-marker-check {
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 8.5L6.5 12L13 4.5' fill='none' stroke='%23ffffff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+      background-image: url("https://m.media-amazon.com/images/G/01/x-locale/cs/ship-track/pt2/milestone_checkmark_2x._V516143779_.png");
       background-position: center;
       background-size: contain;
       background-repeat: no-repeat;
@@ -871,7 +869,7 @@
 
     #pageContainer.pt-redesign-header .widgetHeader,
     #pageContainer .pt-card.delivery-card h3 {
-      font-family: Arial, sans-serif;
+      font-family: "Amazon Ember", Arial, sans-serif;
       font-size: 18px;
       color: #002F36;
       line-height: 25px;
@@ -927,7 +925,7 @@
     }
 
     .CUSTOMER_DELIVERY_PROFILE-desktop-icon {
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect x='5' y='6' width='26' height='24' rx='4' fill='%23e7f4f5' stroke='%23008296' stroke-width='1.8'/%3E%3Cpath d='M11 13h14M11 18h14M11 23h9' stroke='%23008296' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
+      background-image: url("https://m.media-amazon.com/images/G/01/cs/globalConnectionsIcons/DeliveryInstructions_V1_36_desktop.svg");
     }
 
     .widgetLink-sublabel {
@@ -1223,20 +1221,17 @@
 </head>
 <body>
 
-  <!-- SHOPTRACK DEMO NAVBAR -->
+  <!-- AMAZON.IN NAVBAR -->
   <header id="navbar-main">
     <!-- DESKTOP NAVBAR -->
     <div id="nav-belt">
-      <a href="../../your-orders/" class="nav-a st-brand-link" aria-label="ShopTrack Demo Home">
-        <svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true" style="flex-shrink:0"><rect width="64" height="64" rx="14" fill="#232f3e"/><path d="M32 10L52 20.5V43.5L32 54L12 43.5V20.5L32 10Z" fill="#131921" stroke="#ff9900" stroke-width="3.6" stroke-linejoin="round"/><path d="M12 20.5L32 31L52 20.5M32 31V54" fill="none" stroke="#ff9900" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span class="st-brand-wordmark">ShopTrack <span class="st-brand-badge">Demo</span></span>
+      <a href="../../your-orders/" id="nav-logo-sprites" class="nav-a" aria-label="Amazon.in">
+        <span class="nav-logo-sprite"></span>
+        <span class="nav-logo-locale">.in</span>
       </a>
 
       <a href="../../your-orders/" class="nav-a">
-        <svg class="nav-loc-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-          <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-          <circle cx="12" cy="10" r="3"></circle>
-        </svg>
+        <div id="nav-packard-glow-loc-icon"></div>
         <div id="glow-ingress-block">
           <span class="nav-line-1">Deliver to rohan</span>
           <span class="nav-line-2">Hajipur 844505</span>
@@ -1244,38 +1239,33 @@
       </a>
 
       <div id="nav-fill-search">
-        <form id="nav-search-bar-form" class="st-global-search" action="../../your-orders/" method="GET" role="search">
+        <form id="nav-search-bar-form" action="https://www.amazon.in/s/ref=nb_sb_noss" method="GET" role="search">
           <div class="nav-search-scope">
-            <select id="searchDropdownBox" name="scope" aria-label="Search scope">
-              <option value="all" selected>All Orders</option>
-              <option value="today">Arriving Today</option>
-              <option value="dec10">Tomorrow (10 Dec)</option>
-              <option value="dec11">11 Dec</option>
-              <option value="gift-cards">Gift Cards</option>
-              <option value="returns">Returns</option>
+            <select id="searchDropdownBox" name="url" aria-label="Search in">
+              <option value="search-alias=todays-deals" selected>Deals</option>
+              <option value="search-alias=aps">All Categories</option>
+              <option value="search-alias=gift-cards">Gift Cards</option>
+              <option value="search-alias=kitchen">Home &amp; Kitchen</option>
+              <option value="search-alias=appliances">Appliances</option>
+              <option value="search-alias=electronics">Electronics</option>
             </select>
           </div>
-          <input type="text" id="twotabsearchtextbox" name="q" placeholder="Search orders in ShopTrack Demo" aria-label="Search orders in ShopTrack Demo">
+          <input type="text" id="twotabsearchtextbox" name="field-keywords" placeholder="Search Amazon.in" aria-label="Search Amazon.in">
           <div class="nav-search-submit">
-            <button id="nav-search-submit-button" type="submit" aria-label="Search">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2.4">
-                <circle cx="11" cy="11" r="7"></circle>
-                <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
-              </svg>
-            </button>
+            <input id="nav-search-submit-button" type="submit" value="Go" aria-label="Go">
           </div>
         </form>
       </div>
 
       <div id="nav-tools">
-        <a href="../../your-orders/" class="nav-a" aria-label="English India">
+        <a href="https://www.amazon.in/customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=topnav_lang" class="nav-a" aria-label="English">
           <div>
             <span class="nav-line-1">&nbsp;</span>
             <span class="nav-line-2"><span class="icp-flag-in"></span>EN<span class="nav-arrow-sm"></span></span>
           </div>
         </a>
 
-        <a href="../../your-orders/" class="nav-a">
+        <a href="https://www.amazon.in/gp/css/homepage.html?ref_=nav_youraccount_btn" class="nav-a">
           <div>
             <span class="nav-line-1">Hello, Rohan</span>
             <span class="nav-line-2">Account &amp; Lists<span class="nav-arrow-sm"></span></span>
@@ -1289,14 +1279,10 @@
           </div>
         </a>
 
-        <a href="../../apay-products/gc/claimCode/" id="nav-cart" class="nav-a" aria-label="Wallet Balance ₹45,079">
+        <a href="https://www.amazon.in/gp/cart/view.html?ref_=nav_cart" id="nav-cart" class="nav-a" aria-label="0 items in cart">
           <div id="nav-cart-count-container">
             <span id="nav-cart-count">0</span>
-            <svg width="30" height="24" viewBox="0 0 36 28" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M2 5h5l4 14h16l3-9"></path>
-              <circle cx="13" cy="24" r="2.2" fill="#ffffff"></circle>
-              <circle cx="25" cy="24" r="2.2" fill="#ffffff"></circle>
-            </svg>
+            <span class="nav-cart-icon"></span>
           </div>
           <span class="nav-line-2" style="align-self: flex-end; padding-bottom: 4px;">Cart</span>
         </a>
@@ -1304,36 +1290,30 @@
     </div>
 
     <div id="nav-main-sub">
-      <button type="button" class="nav-sub-btn" data-open-drawer="true" aria-label="Open All Menu">
-        <svg width="17" height="14" viewBox="0 0 18 14" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round">
-          <line x1="1" y1="2" x2="17" y2="2"></line>
-          <line x1="1" y1="7" x2="17" y2="7"></line>
-          <line x1="1" y1="12" x2="17" y2="12"></line>
-        </svg>
-        <strong>All</strong>
-      </button>
-      <a href="../../apay-products/gc/claimCode/" class="nav-wallet-pill"><span class="wallet-blue">ShopPay</span><span class="wallet-sub">₹45,079 Balance</span></a>
+      <a href="../../your-orders/"><span class="hm-icon"></span><strong>All</strong></a>
+      <a href="../../apay-products/gc/claimCode/" class="nav-alexa-pill"><span class="alexa-blue">alexa</span><span class="alexa-sub">for shopping</span></a>
       <a href="../../apay-products/gc/claimCode/">Gift Cards</a>
       <a href="../../apay-products/gc/claimCode/">Today's Deals</a>
       <a href="../../apay-products/gc/claimCode/">Coupons</a>
-      <a href="../../your-orders/?filter=today">Arriving Today</a>
-      <a href="../../progress-tracker/package/?track=ship-monday">Track Shipments</a>
-      <a href="../../your-orders/?q=kitchen">Home &amp; Kitchen</a>
-      <a href="../../your-orders/?q=shoes">Footwear</a>
-      <a href="../../your-orders/returns/">Returns Centre</a>
+      <a href="https://www.amazon.in/fresh?ref_=nav_cs_fresh">Fresh</a>
+      <a href="https://www.amazon.in/gp/browse.html?node=2454178031">Grocery &amp; Gourmet Foods</a>
+      <a href="../../apay-products/gc/claimCode/">Amazon Pay</a>
+      <a href="https://www.amazon.in/gp/history?ref_=nav_cs_timeline">Browsing History<span class="nav-arrow-sm"></span></a>
+      <a href="https://www.amazon.in/mobile-phones/b/?ie=UTF8&node=1389401031">Mobiles</a>
       <a href="../../your-orders/">Buy Again</a>
+      <a href="https://www.amazon.in/gp/help/customer/display.html?nodeId=200507590">Customer Service</a>
     </div>
 
-    <!-- MOBILE NAVBAR + DRAWER TRIGGER -->
+    <!-- MOBILE NAVBAR (MATCHES AMAZON.IN PHONE UI) -->
     <div id="nav-mobile">
       <div class="mob-top-row">
         <div class="mob-left">
-          <button type="button" class="mob-hamburger" data-open-drawer="true" aria-label="Open Menu">
+          <a href="../../your-orders/" class="mob-hamburger" aria-label="Menu">
             <span></span><span></span><span></span>
-          </button>
-          <a href="../../your-orders/" class="mob-logo" aria-label="ShopTrack Demo">
-            <svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true" style="flex-shrink:0"><rect width="64" height="64" rx="14" fill="#232f3e"/><path d="M32 10L52 20.5V43.5L32 54L12 43.5V20.5L32 10Z" fill="#131921" stroke="#ff9900" stroke-width="3.6" stroke-linejoin="round"/><path d="M12 20.5L32 31L52 20.5M32 31V54" fill="none" stroke="#ff9900" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <span class="st-brand-wordmark">ShopTrack <span class="st-brand-badge">Demo</span></span>
+          </a>
+          <a href="../../your-orders/" class="mob-logo" aria-label="Amazon.in">
+            <span class="nav-logo-sprite"></span>
+            <span class="nav-logo-locale">.in</span>
           </a>
         </div>
         <div class="mob-right">
@@ -1344,7 +1324,7 @@
               <path d="M4 20c0-3.5 3.6-6 8-6s8 2.5 8 6"></path>
             </svg>
           </a>
-          <a href="../../apay-products/gc/claimCode/" class="mob-cart-link" aria-label="Cart">
+          <a href="https://www.amazon.in/gp/cart/view.html?ref_=nav_cart" class="mob-cart-link" aria-label="Cart">
             <span class="mob-cart-count">0</span>
             <svg width="30" height="24" viewBox="0 0 36 28" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M2 5h5l4 14h16l3-9"></path>
@@ -1356,8 +1336,8 @@
       </div>
 
       <div class="mob-search-row">
-        <form class="mob-search-form st-global-search" action="../../your-orders/" method="GET" role="search">
-          <input type="text" class="mob-search-input" name="q" placeholder="Search orders in ShopTrack" aria-label="Search orders in ShopTrack">
+        <form class="mob-search-form" action="https://www.amazon.in/s/ref=nb_sb_noss" method="GET" role="search">
+          <input type="text" class="mob-search-input" name="field-keywords" placeholder="Search Amazon.in" aria-label="Search Amazon.in">
           <button type="submit" class="mob-search-btn" aria-label="Search">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2.4">
               <circle cx="11" cy="11" r="7"></circle>
@@ -1365,19 +1345,21 @@
             </svg>
           </button>
         </form>
-        <a href="../../apay-products/gc/claimCode/" class="mob-wallet-btn" aria-label="ShopPay Gift Card Balance">₹</a>
+        <a href="../../apay-products/gc/claimCode/" class="mob-alexa-btn" aria-label="Alexa / Gift Card">a</a>
       </div>
 
       <div class="mob-links-row">
-        <button type="button" class="mob-cat-btn" data-open-drawer="true"><span class="mob-cat-sub">Shop By</span><strong>Category</strong></button>
+        <a href="../../your-orders/"><span class="mob-cat-sub">Shop By</span><strong>Category</strong></a>
         <a href="../../apay-products/gc/claimCode/">Deals</a>
         <a href="../../apay-products/gc/claimCode/">Gift Cards</a>
-        <a href="../../apay-products/gc/claimCode/">ShopPay</a>
+        <a href="../../apay-products/gc/claimCode/">Amazon Pay</a>
         <a href="../../apay-products/gc/claimCode/">Coupons</a>
         <a href="../../your-orders/">Orders</a>
-        <a href="../../your-orders/?filter=today">Today</a>
-        <a href="../../progress-tracker/package/?track=ship-monday">Track</a>
-        <a href="../../your-orders/returns/">Returns</a>
+        <a href="../../your-orders/">Buy Again</a>
+        <a href="https://www.amazon.in/fresh?ref_=nav_cs_fresh">Fresh</a>
+        <a href="https://www.amazon.in/mobile-phones/b/?ie=UTF8&node=1389401031">Mobiles</a>
+        <a href="https://www.amazon.in/b/?node=2838698031">Sell</a>
+        <a href="https://www.amazon.in/gp/help/customer/display.html?nodeId=200507590">Customer Service</a>
       </div>
 
       <div class="mob-glow-row">
@@ -1388,12 +1370,12 @@
           </svg>
           <span>Deliver to 844505 &#9662;</span>
         </a>
-        <a href="../../your-orders/?filter=today" class="mob-plus-btn">Arriving Today</a>
+        <a href="https://www.amazon.in/prime?ref_=nav_cs_primelink_nonmember" class="mob-prime-btn">Join Prime</a>
       </div>
     </div>
   </header>
 
-  <!-- SHOPTRACK TRACK PACKAGE DEMO CONTENT -->
+  <!-- PURE AMAZON TRACK PACKAGE CONTENT -->
   <div id="pageContainer" class="a-container desktop pt-redesign-header">
     <div id="pageContainer-inner" class="a-row">
 
@@ -1486,7 +1468,7 @@
                     <a class="a-link-normal pt-delivery-card-link" href="#see-all-updates" id="openUpdatesBtn">See all updates</a>
                   </div>
                 </div>
-                <div class="pt-delivery-card-trackingId" id="deliveryCarrierText">Shipped with ShopTrack Express Logistics</div>
+                <div class="pt-delivery-card-trackingId" id="deliveryCarrierText">Shipped with Amazon Transportation Services</div>
                 <div class="pt-delivery-card-trackingId" id="deliveryTrackingIdText">Tracking ID: IN403678941289-1</div>
                 <div class="pt-delivery-card-secondary-title" id="deliveryLatestEventText"></div>
                 <div class="pt-delivery-card-trackingId" id="deliveryDelayNoteText" style="margin-top: 6px; color: #b12704; display: none;"></div>
@@ -1527,8 +1509,8 @@
               <div class="order-id-note" id="orderInfoIdText">Order #403-6789412-8984333</div>
               <div class="a-row a-spacing-medium widgetLink-group">
                 <a class="a-link-normal" href="../../your-orders/">View all orders</a>
-                <a class="a-link-normal" id="viewOrderDetailsLink" href="https://www.ShopTrack/gp/your-account/order-details?orderID=403-6789412-8984333&ref=ppx_pt2_dt_b_change_detail">View order details</a>
-                <a class="a-link-normal" id="cancelOrderLink" href="https://www.ShopTrack/progress-tracker/package/preship/cancel-items?orderID=403-6789412-8984333&ref=ppx_pt2_dt_b_cancel_detail">Cancel order</a>
+                <a class="a-link-normal" id="viewOrderDetailsLink" href="https://www.amazon.in/gp/your-account/order-details?orderID=403-6789412-8984333&ref=ppx_pt2_dt_b_change_detail">View order details</a>
+                <a class="a-link-normal" id="cancelOrderLink" href="https://www.amazon.in/progress-tracker/package/preship/cancel-items?orderID=403-6789412-8984333&ref=ppx_pt2_dt_b_cancel_detail">Cancel order</a>
               </div>
             </div>
           </div>
@@ -1594,49 +1576,49 @@
     </div>
   </div>
 
-  <!-- SHOPTRACK DEMO FOOTER -->
+  <!-- AMAZON FOOTER -->
   <a href="#navbar-main" class="navFooterBackToTop">Back to top</a>
   <footer class="navLeftFooter">
     <div class="navFooterVerticalRow">
       <div>
-        <div class="navFooterColHead">Orders &amp; Tracking</div>
+        <div class="navFooterColHead">Get to Know Us</div>
         <ul>
-          <li><a href="../../your-orders/">All Orders (7 items)</a></li>
-          <li><a href="../../your-orders/?filter=today">Arriving Today (9 Dec)</a></li>
-          <li><a href="../../your-orders/?filter=dec10">Arriving Tomorrow (10 Dec)</a></li>
-          <li><a href="../../your-orders/?filter=dec11">Arriving 11 Dec</a></li>
+          <li><a href="https://www.aboutamazon.in/">About Amazon</a></li>
+          <li><a href="https://amazon.jobs/">Careers</a></li>
+          <li><a href="https://press.aboutamazon.in/">Press Releases</a></li>
+          <li><a href="https://www.amazon.science/">Amazon Science</a></li>
         </ul>
       </div>
       <div>
-        <div class="navFooterColHead">Live Trackers</div>
+        <div class="navFooterColHead">Connect with Us</div>
         <ul>
-          <li><a href="../../progress-tracker/package/?track=ship-monday">Kettle &amp; Extension Board</a></li>
-          <li><a href="../../progress-tracker/package/?track=shoes">Walking Shoes</a></li>
-          <li><a href="../../progress-tracker/package/?track=ship-wednesday">Sink &amp; Mixer</a></li>
-          <li><a href="../../progress-tracker/package/?track=cooker">5L Cooker</a></li>
-          <li><a href="../../progress-tracker/package/?track=trolley">Trolley Bag</a></li>
+          <li><a href="https://www.amazon.in/gp/redirect.html?location=https://www.facebook.com/AmazonIN">Facebook</a></li>
+          <li><a href="https://www.amazon.in/gp/redirect.html?location=https://twitter.com/AmazonIN">Twitter</a></li>
+          <li><a href="https://www.amazon.in/gp/redirect.html?location=https://www.instagram.com/amazondotin">Instagram</a></li>
         </ul>
       </div>
       <div>
-        <div class="navFooterColHead">Wallet &amp; Vouchers</div>
+        <div class="navFooterColHead">Make Money with Us</div>
         <ul>
-          <li><a href="../../apay-products/gc/claimCode/">ShopPay Balance (₹45,079)</a></li>
-          <li><a href="../../apay-products/gc/claimCode/">Redeem Gift Card</a></li>
-          <li><a href="../../apay-products/gc/claimCode/">Deals &amp; Coupons</a></li>
+          <li><a href="https://www.amazon.in/b/?node=2838698031">Sell on Amazon</a></li>
+          <li><a href="https://accelerator.amazon.in/">Sell under Amazon Accelerator</a></li>
+          <li><a href="https://brandservices.amazon.in/">Protect and Build Your Brand</a></li>
+          <li><a href="https://sell.amazon.in/grow-your-business/amazon-global-selling">Amazon Global Selling</a></li>
         </ul>
       </div>
       <div>
-        <div class="navFooterColHead">Support &amp; Returns</div>
+        <div class="navFooterColHead">Let Us Help You</div>
         <ul>
-          <li><a href="../../your-orders/returns/">Returns &amp; Replacements</a></li>
-          <li><a href="../../your-orders/order-details/orderid-403-6789412-8984333/">Sample Order Details</a></li>
-          <li><a href="../../your-orders/">Account Overview (Demo)</a></li>
+          <li><a href="https://www.amazon.in/gp/css/homepage.html">Your Account</a></li>
+          <li><a href="../../your-orders/">Your Orders</a></li>
+          <li><a href="https://www.amazon.in/your-product-safety-alerts">Recalls and Product Safety Alerts</a></li>
+          <li><a href="https://www.amazon.in/gp/help/customer/display.html">Help</a></li>
         </ul>
       </div>
     </div>
   </footer>
   <div class="navFooterCopyright">
-    <span>ShopTrack Demo &middot; Independent Order &amp; Wallet Tracking UI (Not affiliated with Amazon or any external store)</span>
+    <span>&copy; 1996-2026, Amazon.com, Inc. or its affiliates</span>
   </div>
 
   <script>
@@ -1645,37 +1627,37 @@
         kettle: {
           title: "Milton Appliances Go Electric Kettle 1.8 Litre I 3X Protection - Dry Boil, Auto Shut Off, Overheat I 1350 Watt I Super Fast Boiling I Stainless Steel I 360° Power Base I 1 Year Warranty",
           image: "https://m.media-amazon.com/images/I/41o9zcFiv-L.jpg",
-          url: "https://www.ShopTrack/gp/product/B091V8HK8Z/ref=ox_sc_act_title_4?smid=AXOGFIT0PZZ7G&psc=1"
+          url: "https://www.amazon.in/gp/product/B091V8HK8Z/ref=ox_sc_act_title_4?smid=AXOGFIT0PZZ7G&psc=1"
         },
         switchboard: {
           title: "ZEBRONICS Power BAR 145, Extension Board/Strip, 2000 Watts, 10 Amps, 1x Type C Port, 4X Universal Socket, 2X USB Port, LED Indicator, On/Off Switch, Wall Mountable, 5 Meter, Black",
           image: "https://m.media-amazon.com/images/I/41-1y2f40UL.jpg",
-          url: "https://www.ShopTrack/gp/product/B0DQGH24Q5/ref=ox_sc_act_title_3?smid=AJ6SIZC8YQDZX&psc=1"
+          url: "https://www.amazon.in/gp/product/B0DQGH24Q5/ref=ox_sc_act_title_3?smid=AJ6SIZC8YQDZX&psc=1"
         },
         shoes: {
           title: "Campus Women Rollin Walking Shoes",
           image: "https://m.media-amazon.com/images/I/41VaGpE90wL.jpg",
-          url: "https://www.ShopTrack/gp/product/B0HCBRS9VS/ref=ox_sc_act_title_1?smid=A2JTUMWXNY2SJF&th=1&psc=1"
+          url: "https://www.amazon.in/gp/product/B0HCBRS9VS/ref=ox_sc_act_title_1?smid=A2JTUMWXNY2SJF&th=1&psc=1"
         },
         sink: {
           title: "EVANEX Handmade Single Bowl Kitchen Sink 24x18x10 inch | 304 Stainless Steel Sink | Kitchen Sink Including Coupling, Waste Pipe & Vegetable Washing Basket | Black Sink for Kitchen Basin",
           image: "https://m.media-amazon.com/images/I/417KH23IphL.jpg",
-          url: "https://www.ShopTrack/gp/product/B0BBW7NJW3/ref=ox_sc_act_title_5?smid=A140QWSTHAXTXK&th=1"
+          url: "https://www.amazon.in/gp/product/B0BBW7NJW3/ref=ox_sc_act_title_5?smid=A140QWSTHAXTXK&th=1"
         },
         mixer: {
           title: "Longway Super Pro Juicer Mixer Grinder | Up to 750W Max Output Powerful Motor | 4 Jars for Grinding, Mixing, Juicing | 2 Years Warranty (Teal & Black)",
           image: "https://m.media-amazon.com/images/I/41SGMGLimDL.jpg",
-          url: "https://www.ShopTrack/gp/product/B0GYHSGK16/ref=ox_sc_act_title_2?smid=AXOGFIT0PZZ7G&psc=1"
+          url: "https://www.amazon.in/gp/product/B0GYHSGK16/ref=ox_sc_act_title_2?smid=AXOGFIT0PZZ7G&psc=1"
         },
         cooker: {
           title: "Pigeon By Stovekraft All in One Super Cooker Aluminium with Outer Lid Induction and Gas Stove Compatible 5 Litre Capacity for Healthy Cooking (Black)",
           image: "https://m.media-amazon.com/images/I/31vil0eFdPL.jpg",
-          url: "https://www.ShopTrack/dp/B00N143BAI?ref=ppx_yo2ov_dt_b_fed_asin_title"
+          url: "https://www.amazon.in/dp/B00N143BAI?ref=ppx_yo2ov_dt_b_fed_asin_title"
         },
         trolley: {
           title: "Safari Thorium Royale 8 Wheels 66cm Medium Size Trolley Bag Hard Case Checkin Polycarbonate Luggage, TSA Lock, Wet Pouch Organized Interior, Suitcase for Travel, Trolley Bags for Travel, Vanilla Tan",
           image: "https://m.media-amazon.com/images/I/31YOy8MqpsL.jpg",
-          url: "https://www.ShopTrack/dp/B097B45LDH?ref=ppx_yo2ov_dt_b_fed_asin_title"
+          url: "https://www.amazon.in/dp/B097B45LDH?ref=ppx_yo2ov_dt_b_fed_asin_title"
         }
       };
 
@@ -1683,13 +1665,13 @@
         { day: "Wednesday, 9 December", time: "10:15 AM", desc: "Package arrived at a carrier facility.", loc: "Mahua, BIHAR IN" },
         { day: "Tuesday, 8 December", time: "6:30 PM", desc: "Package delayed in transit — Weather and local dispatch congestion at Mahua delivery station prevented scheduled Tuesday delivery; rescheduled for Wednesday, 9 December.", loc: "Mahua, BIHAR IN" },
         { day: "Tuesday, 8 December", time: "1:45 PM", desc: "Package arrived at a carrier facility.", loc: "Mahua, BIHAR IN" },
-        { day: "Tuesday, 8 December", time: "9:20 AM", desc: "Package departed a carrier sorting facility.", loc: "Hajipur, BIHAR IN" },
+        { day: "Tuesday, 8 December", time: "9:20 AM", desc: "Package departed an Amazon facility.", loc: "Hajipur, BIHAR IN" },
         { day: "Monday, 7 December", time: "4:45 PM", desc: "A carrier delay has occurred — Shipment missed the afternoon dispatch window at Hajipur sorting facility due to heavy transit volume; delivery updated to Tuesday, 8 December.", loc: "Hajipur, BIHAR IN" },
-        { day: "Monday, 7 December", time: "1:10 PM", desc: "Package arrived at a carrier sorting facility.", loc: "Hajipur, BIHAR IN" },
-        { day: "Sunday, 6 December", time: "6:15 PM", desc: "Package arrived at a carrier sorting facility.", loc: "Patna, BIHAR IN" },
-        { day: "Friday, 4 December", time: "7:10 PM", desc: "Package departed a carrier sorting facility.", loc: "Lucknow, UTTAR PRADESH IN" },
-        { day: "Friday, 4 December", time: "9:05 AM", desc: "Package arrived at a carrier sorting facility.", loc: "Lucknow, UTTAR PRADESH IN" },
-        { day: "Wednesday, 2 December", time: "4:50 PM", desc: "Package departed a carrier sorting facility.", loc: "Gurugram, HARYANA IN" },
+        { day: "Monday, 7 December", time: "1:10 PM", desc: "Package arrived at an Amazon facility.", loc: "Hajipur, BIHAR IN" },
+        { day: "Sunday, 6 December", time: "6:15 PM", desc: "Package arrived at an Amazon facility.", loc: "Patna, BIHAR IN" },
+        { day: "Friday, 4 December", time: "7:10 PM", desc: "Package departed an Amazon facility.", loc: "Lucknow, UTTAR PRADESH IN" },
+        { day: "Friday, 4 December", time: "9:05 AM", desc: "Package arrived at an Amazon facility.", loc: "Lucknow, UTTAR PRADESH IN" },
+        { day: "Wednesday, 2 December", time: "4:50 PM", desc: "Package departed an Amazon facility.", loc: "Gurugram, HARYANA IN" },
         { day: "Tuesday, 1 December", time: "11:20 AM", desc: "Package left the shipper facility and is in transit.", loc: "Ambala, HARYANA IN" },
         { day: "Tuesday, 1 December", time: "8:10 AM", desc: "Carrier picked up the package.", loc: "Ambala, HARYANA IN" },
         { day: "Monday, 30 November", time: "4:35 PM", desc: "Order placed.", loc: "" }
@@ -1699,13 +1681,13 @@
         { day: "Wednesday, 9 December", time: "10:15 AM", desc: "Package arrived at a carrier facility.", loc: "Mahua, BIHAR IN" },
         { day: "Tuesday, 8 December", time: "6:30 PM", desc: "Package delayed in transit — Weather and local dispatch congestion at Mahua delivery station prevented scheduled Tuesday delivery; rescheduled for Wednesday, 9 December.", loc: "Mahua, BIHAR IN" },
         { day: "Tuesday, 8 December", time: "1:45 PM", desc: "Package arrived at a carrier facility.", loc: "Mahua, BIHAR IN" },
-        { day: "Tuesday, 8 December", time: "9:20 AM", desc: "Package departed a carrier sorting facility.", loc: "Hajipur, BIHAR IN" },
+        { day: "Tuesday, 8 December", time: "9:20 AM", desc: "Package departed an Amazon facility.", loc: "Hajipur, BIHAR IN" },
         { day: "Monday, 7 December", time: "4:45 PM", desc: "A carrier delay has occurred — Shipment missed the afternoon dispatch window at Hajipur sorting facility due to heavy transit volume; delivery updated to Tuesday, 8 December.", loc: "Hajipur, BIHAR IN" },
-        { day: "Monday, 7 December", time: "2:05 PM", desc: "Package arrived at a carrier sorting facility.", loc: "Hajipur, BIHAR IN" },
-        { day: "Sunday, 6 December", time: "7:40 PM", desc: "Package arrived at a carrier sorting facility.", loc: "Patna, BIHAR IN" },
-        { day: "Friday, 4 December", time: "8:30 PM", desc: "Package departed a carrier sorting facility.", loc: "Kolkata, WEST BENGAL IN" },
-        { day: "Friday, 4 December", time: "11:15 AM", desc: "Package arrived at a carrier sorting facility.", loc: "Kolkata, WEST BENGAL IN" },
-        { day: "Wednesday, 2 December", time: "6:00 PM", desc: "Package departed a carrier sorting facility.", loc: "Hyderabad, TELANGANA IN" },
+        { day: "Monday, 7 December", time: "2:05 PM", desc: "Package arrived at an Amazon facility.", loc: "Hajipur, BIHAR IN" },
+        { day: "Sunday, 6 December", time: "7:40 PM", desc: "Package arrived at an Amazon facility.", loc: "Patna, BIHAR IN" },
+        { day: "Friday, 4 December", time: "8:30 PM", desc: "Package departed an Amazon facility.", loc: "Kolkata, WEST BENGAL IN" },
+        { day: "Friday, 4 December", time: "11:15 AM", desc: "Package arrived at an Amazon facility.", loc: "Kolkata, WEST BENGAL IN" },
+        { day: "Wednesday, 2 December", time: "6:00 PM", desc: "Package departed an Amazon facility.", loc: "Hyderabad, TELANGANA IN" },
         { day: "Tuesday, 1 December", time: "3:40 PM", desc: "Package left the shipper facility and is in transit.", loc: "Chennai, TAMIL NADU IN" },
         { day: "Tuesday, 1 December", time: "10:25 AM", desc: "Carrier picked up the package.", loc: "Chennai, TAMIL NADU IN" },
         { day: "Monday, 30 November", time: "4:35 PM", desc: "Order placed.", loc: "" }
@@ -1713,15 +1695,15 @@
 
       var TUESDAY_EVENTS = [
         { day: "Wednesday, 9 December", time: "10:35 AM", desc: "Package arrived at a carrier facility.", loc: "Mahua, BIHAR IN" },
-        { day: "Wednesday, 9 December", time: "7:20 AM", desc: "Package departed a carrier sorting facility.", loc: "Hajipur, BIHAR IN" },
+        { day: "Wednesday, 9 December", time: "7:20 AM", desc: "Package departed an Amazon facility.", loc: "Hajipur, BIHAR IN" },
         { day: "Tuesday, 8 December", time: "5:40 PM", desc: "A carrier delay has occurred — Shipment arrived late at Hajipur delivery station and missed Tuesday out-for-delivery dispatch; rescheduled for Wednesday, 9 December.", loc: "Hajipur, BIHAR IN" },
-        { day: "Tuesday, 8 December", time: "2:10 PM", desc: "Package arrived at a carrier sorting facility.", loc: "Hajipur, BIHAR IN" },
-        { day: "Tuesday, 8 December", time: "9:30 AM", desc: "Package departed a carrier sorting facility.", loc: "Patna, BIHAR IN" },
+        { day: "Tuesday, 8 December", time: "2:10 PM", desc: "Package arrived at an Amazon facility.", loc: "Hajipur, BIHAR IN" },
+        { day: "Tuesday, 8 December", time: "9:30 AM", desc: "Package departed an Amazon facility.", loc: "Patna, BIHAR IN" },
         { day: "Monday, 7 December", time: "5:15 PM", desc: "Package delayed in transit — Carrier delay at regional sortation hub due to route congestion.", loc: "Patna, BIHAR IN" },
-        { day: "Monday, 7 December", time: "1:50 PM", desc: "Package arrived at a carrier sorting facility.", loc: "Patna, BIHAR IN" },
-        { day: "Monday, 7 December", time: "5:15 AM", desc: "Package departed a carrier sorting facility.", loc: "Varanasi, UTTAR PRADESH IN" },
-        { day: "Sunday, 6 December", time: "6:40 PM", desc: "Package arrived at a carrier sorting facility.", loc: "Varanasi, UTTAR PRADESH IN" },
-        { day: "Friday, 4 December", time: "9:10 PM", desc: "Package arrived at a carrier sorting facility.", loc: "Kanpur, UTTAR PRADESH IN" },
+        { day: "Monday, 7 December", time: "1:50 PM", desc: "Package arrived at an Amazon facility.", loc: "Patna, BIHAR IN" },
+        { day: "Monday, 7 December", time: "5:15 AM", desc: "Package departed an Amazon facility.", loc: "Varanasi, UTTAR PRADESH IN" },
+        { day: "Sunday, 6 December", time: "6:40 PM", desc: "Package arrived at an Amazon facility.", loc: "Varanasi, UTTAR PRADESH IN" },
+        { day: "Friday, 4 December", time: "9:10 PM", desc: "Package arrived at an Amazon facility.", loc: "Kanpur, UTTAR PRADESH IN" },
         { day: "Wednesday, 2 December", time: "4:30 PM", desc: "Package left the shipper facility and is in transit.", loc: "Agra, UTTAR PRADESH IN" },
         { day: "Wednesday, 2 December", time: "11:45 AM", desc: "Carrier picked up the package.", loc: "Agra, UTTAR PRADESH IN" },
         { day: "Monday, 30 November", time: "5:10 PM", desc: "Order placed.", loc: "" }
@@ -1729,13 +1711,13 @@
 
       var SINK_EVENTS = [
         { day: "Wednesday, 9 December", time: "10:50 AM", desc: "Package arrived at a carrier facility.", loc: "Mahua, BIHAR IN" },
-        { day: "Wednesday, 9 December", time: "7:05 AM", desc: "Package departed a carrier sorting facility.", loc: "Hajipur, BIHAR IN" },
-        { day: "Tuesday, 8 December", time: "9:40 PM", desc: "Package arrived at a carrier sorting facility.", loc: "Hajipur, BIHAR IN" },
-        { day: "Tuesday, 8 December", time: "1:20 PM", desc: "Package arrived at a carrier sorting facility.", loc: "Patna, BIHAR IN" },
+        { day: "Wednesday, 9 December", time: "7:05 AM", desc: "Package departed an Amazon facility.", loc: "Hajipur, BIHAR IN" },
+        { day: "Tuesday, 8 December", time: "9:40 PM", desc: "Package arrived at an Amazon facility.", loc: "Hajipur, BIHAR IN" },
+        { day: "Tuesday, 8 December", time: "1:20 PM", desc: "Package arrived at an Amazon facility.", loc: "Patna, BIHAR IN" },
         { day: "Monday, 7 December", time: "5:40 PM", desc: "Package delayed in transit — Linehaul transit delay between regional sorting centers; scheduled for Wednesday, 9 December.", loc: "Nagpur, MAHARASHTRA IN" },
-        { day: "Monday, 7 December", time: "9:30 AM", desc: "Package arrived at a carrier sorting facility.", loc: "Nagpur, MAHARASHTRA IN" },
-        { day: "Saturday, 5 December", time: "7:50 PM", desc: "Package departed a carrier sorting facility.", loc: "Surat, GUJARAT IN" },
-        { day: "Saturday, 5 December", time: "11:05 AM", desc: "Package arrived at a carrier sorting facility.", loc: "Surat, GUJARAT IN" },
+        { day: "Monday, 7 December", time: "9:30 AM", desc: "Package arrived at an Amazon facility.", loc: "Nagpur, MAHARASHTRA IN" },
+        { day: "Saturday, 5 December", time: "7:50 PM", desc: "Package departed an Amazon facility.", loc: "Surat, GUJARAT IN" },
+        { day: "Saturday, 5 December", time: "11:05 AM", desc: "Package arrived at an Amazon facility.", loc: "Surat, GUJARAT IN" },
         { day: "Thursday, 3 December", time: "5:25 PM", desc: "Package left the shipper facility and is in transit.", loc: "Ahmedabad, GUJARAT IN" },
         { day: "Thursday, 3 December", time: "1:40 PM", desc: "Carrier picked up the package.", loc: "Ahmedabad, GUJARAT IN" },
         { day: "Monday, 30 November", time: "5:20 PM", desc: "Order placed.", loc: "" }
@@ -1743,35 +1725,35 @@
 
       var MIXER_EVENTS = [
         { day: "Wednesday, 9 December", time: "10:50 AM", desc: "Package arrived at a carrier facility.", loc: "Mahua, BIHAR IN" },
-        { day: "Wednesday, 9 December", time: "7:05 AM", desc: "Package departed a carrier sorting facility.", loc: "Hajipur, BIHAR IN" },
-        { day: "Tuesday, 8 December", time: "10:05 PM", desc: "Package arrived at a carrier sorting facility.", loc: "Hajipur, BIHAR IN" },
-        { day: "Tuesday, 8 December", time: "2:05 PM", desc: "Package arrived at a carrier sorting facility.", loc: "Gaya, BIHAR IN" },
+        { day: "Wednesday, 9 December", time: "7:05 AM", desc: "Package departed an Amazon facility.", loc: "Hajipur, BIHAR IN" },
+        { day: "Tuesday, 8 December", time: "10:05 PM", desc: "Package arrived at an Amazon facility.", loc: "Hajipur, BIHAR IN" },
+        { day: "Tuesday, 8 December", time: "2:05 PM", desc: "Package arrived at an Amazon facility.", loc: "Gaya, BIHAR IN" },
         { day: "Monday, 7 December", time: "6:10 PM", desc: "Package delayed in transit — Linehaul transit delay between regional sorting centers; scheduled for Wednesday, 9 December.", loc: "Raipur, CHHATTISGARH IN" },
-        { day: "Monday, 7 December", time: "10:15 AM", desc: "Package arrived at a carrier sorting facility.", loc: "Raipur, CHHATTISGARH IN" },
-        { day: "Saturday, 5 December", time: "9:20 PM", desc: "Package departed a carrier sorting facility.", loc: "Pune, MAHARASHTRA IN" },
-        { day: "Saturday, 5 December", time: "1:00 PM", desc: "Package arrived at a carrier sorting facility.", loc: "Pune, MAHARASHTRA IN" },
+        { day: "Monday, 7 December", time: "10:15 AM", desc: "Package arrived at an Amazon facility.", loc: "Raipur, CHHATTISGARH IN" },
+        { day: "Saturday, 5 December", time: "9:20 PM", desc: "Package departed an Amazon facility.", loc: "Pune, MAHARASHTRA IN" },
+        { day: "Saturday, 5 December", time: "1:00 PM", desc: "Package arrived at an Amazon facility.", loc: "Pune, MAHARASHTRA IN" },
         { day: "Thursday, 3 December", time: "3:55 PM", desc: "Package left the shipper facility and is in transit.", loc: "Bhiwandi, MAHARASHTRA IN" },
         { day: "Thursday, 3 December", time: "10:15 AM", desc: "Carrier picked up the package.", loc: "Bhiwandi, MAHARASHTRA IN" },
         { day: "Monday, 30 November", time: "5:20 PM", desc: "Order placed.", loc: "" }
       ];
 
       var COOKER_EVENTS = [
-        { day: "Wednesday, 9 December", time: "9:50 AM", desc: "Package arrived at a carrier sorting facility.", loc: "Patna, BIHAR IN" },
-        { day: "Tuesday, 8 December", time: "3:15 PM", desc: "Package departed a carrier sorting facility.", loc: "Nagpur, MAHARASHTRA IN" },
-        { day: "Tuesday, 8 December", time: "6:10 AM", desc: "Package arrived at a carrier sorting facility.", loc: "Nagpur, MAHARASHTRA IN" },
-        { day: "Sunday, 6 December", time: "8:45 PM", desc: "Package departed a carrier sorting facility.", loc: "Hyderabad, TELANGANA IN" },
-        { day: "Sunday, 6 December", time: "11:30 AM", desc: "Package arrived at a carrier sorting facility.", loc: "Hyderabad, TELANGANA IN" },
+        { day: "Wednesday, 9 December", time: "9:50 AM", desc: "Package arrived at an Amazon facility.", loc: "Patna, BIHAR IN" },
+        { day: "Tuesday, 8 December", time: "3:15 PM", desc: "Package departed an Amazon facility.", loc: "Nagpur, MAHARASHTRA IN" },
+        { day: "Tuesday, 8 December", time: "6:10 AM", desc: "Package arrived at an Amazon facility.", loc: "Nagpur, MAHARASHTRA IN" },
+        { day: "Sunday, 6 December", time: "8:45 PM", desc: "Package departed an Amazon facility.", loc: "Hyderabad, TELANGANA IN" },
+        { day: "Sunday, 6 December", time: "11:30 AM", desc: "Package arrived at an Amazon facility.", loc: "Hyderabad, TELANGANA IN" },
         { day: "Friday, 4 December", time: "5:20 PM", desc: "Package left the shipper facility and is in transit.", loc: "Bengaluru, KARNATAKA IN" },
         { day: "Thursday, 3 December", time: "2:05 PM", desc: "Carrier picked up the package.", loc: "Bengaluru, KARNATAKA IN" },
         { day: "Monday, 30 November", time: "6:15 PM", desc: "Order placed.", loc: "" }
       ];
 
       var TROLLEY_EVENTS = [
-        { day: "Wednesday, 9 December", time: "9:30 AM", desc: "Package arrived at a carrier sorting facility.", loc: "Varanasi, UTTAR PRADESH IN" },
-        { day: "Tuesday, 8 December", time: "8:10 PM", desc: "Package departed a carrier sorting facility.", loc: "Bhopal, MADHYA PRADESH IN" },
-        { day: "Tuesday, 8 December", time: "2:50 PM", desc: "Package arrived at a carrier sorting facility.", loc: "Bhopal, MADHYA PRADESH IN" },
-        { day: "Tuesday, 8 December", time: "7:20 AM", desc: "Package departed a carrier sorting facility.", loc: "Indore, MADHYA PRADESH IN" },
-        { day: "Sunday, 6 December", time: "9:15 PM", desc: "Package arrived at a carrier sorting facility.", loc: "Indore, MADHYA PRADESH IN" },
+        { day: "Wednesday, 9 December", time: "9:30 AM", desc: "Package arrived at an Amazon facility.", loc: "Varanasi, UTTAR PRADESH IN" },
+        { day: "Tuesday, 8 December", time: "8:10 PM", desc: "Package departed an Amazon facility.", loc: "Bhopal, MADHYA PRADESH IN" },
+        { day: "Tuesday, 8 December", time: "2:50 PM", desc: "Package arrived at an Amazon facility.", loc: "Bhopal, MADHYA PRADESH IN" },
+        { day: "Tuesday, 8 December", time: "7:20 AM", desc: "Package departed an Amazon facility.", loc: "Indore, MADHYA PRADESH IN" },
+        { day: "Sunday, 6 December", time: "9:15 PM", desc: "Package arrived at an Amazon facility.", loc: "Indore, MADHYA PRADESH IN" },
         { day: "Friday, 4 December", time: "4:40 PM", desc: "Package left the shipper facility and is in transit.", loc: "Vadodara, GUJARAT IN" },
         { day: "Thursday, 3 December", time: "12:10 PM", desc: "Carrier picked up the package.", loc: "Vadodara, GUJARAT IN" },
         { day: "Tuesday, 1 December", time: "3:25 PM", desc: "Order placed.", loc: "" }
@@ -1784,7 +1766,7 @@
           statusMain: "Shipped",
           barBeforeOutPct: 87,
           trackingId: "IN403678941289-1",
-          carrier: "ShopTrack Express Logistics",
+          carrier: "Amazon Transportation Services",
           items: [ITEMS.kettle, ITEMS.switchboard],
           events: KETTLE_EVENTS
         },
@@ -1794,7 +1776,7 @@
           statusMain: "Shipped",
           barBeforeOutPct: 87,
           trackingId: "IN403678941289-KT",
-          carrier: "ShopTrack Express Logistics",
+          carrier: "Amazon Transportation Services",
           items: [ITEMS.kettle],
           events: KETTLE_EVENTS
         },
@@ -1804,7 +1786,7 @@
           statusMain: "Shipped",
           barBeforeOutPct: 87,
           trackingId: "IN403678941289-SB",
-          carrier: "ShopTrack Express Logistics",
+          carrier: "Amazon Transportation Services",
           items: [ITEMS.switchboard],
           events: SWITCHBOARD_EVENTS
         },
@@ -1814,7 +1796,7 @@
           statusMain: "Shipped",
           barBeforeOutPct: 87,
           trackingId: "IN403678941289-SH",
-          carrier: "ShopTrack Express Logistics",
+          carrier: "Amazon Transportation Services",
           items: [ITEMS.shoes],
           events: TUESDAY_EVENTS
         },
@@ -1824,7 +1806,7 @@
           statusMain: "Shipped",
           barBeforeOutPct: 87,
           trackingId: "IN403678941289-3",
-          carrier: "ShopTrack Express Logistics",
+          carrier: "Amazon Transportation Services",
           items: [ITEMS.sink, ITEMS.mixer],
           events: SINK_EVENTS
         },
@@ -1834,7 +1816,7 @@
           statusMain: "Shipped",
           barBeforeOutPct: 87,
           trackingId: "IN403678941289-SK",
-          carrier: "ShopTrack Express Logistics",
+          carrier: "Amazon Transportation Services",
           items: [ITEMS.sink],
           events: SINK_EVENTS
         },
@@ -1844,7 +1826,7 @@
           statusMain: "Shipped",
           barBeforeOutPct: 87,
           trackingId: "IN403678941289-MX",
-          carrier: "ShopTrack Express Logistics",
+          carrier: "Amazon Transportation Services",
           items: [ITEMS.mixer],
           events: MIXER_EVENTS
         },
@@ -1854,7 +1836,7 @@
           statusMain: "Shipped",
           barBeforeOutPct: 64,
           trackingId: "IN403678941289-CK",
-          carrier: "ShopTrack Express Logistics",
+          carrier: "Amazon Transportation Services",
           items: [ITEMS.cooker],
           events: COOKER_EVENTS
         },
@@ -1864,7 +1846,7 @@
           statusMain: "Shipped",
           barBeforeOutPct: 45,
           trackingId: "IN403678941289-TR",
-          carrier: "ShopTrack Express Logistics",
+          carrier: "Amazon Transportation Services",
           items: [ITEMS.trolley],
           events: TROLLEY_EVENTS
         }
@@ -1899,14 +1881,14 @@
       document.getElementById("viewOrderDetailsLink").href =
         "../../your-orders/order-details/orderid-" + cfg.orderId + "/";
       document.getElementById("cancelOrderLink").href =
-        "https://www.ShopTrack/progress-tracker/package/preship/cancel-items?orderID=" + cfg.orderId + "&ref=ppx_pt2_dt_b_cancel_detail";
+        "https://www.amazon.in/progress-tracker/package/preship/cancel-items?orderID=" + cfg.orderId + "&ref=ppx_pt2_dt_b_cancel_detail";
 
       var thumbList = document.getElementById("promiseThumbList");
       cfg.items.forEach(function (item) {
         var li = document.createElement("li");
         li.className = "a-carousel-card";
         li.innerHTML =
-          '<a class="a-link-normal image-wrapper" href="../../your-orders/order-details/orderid-' + cfg.orderId + '/" title="' + item.title.replace(/"/g, '&quot;') + '">' +
+          '<a class="a-link-normal image-wrapper" href="' + item.url + '" target="_blank" rel="noopener" title="' + item.title.replace(/"/g, '&quot;') + '">' +
             '<img class="asin-image" src="' + item.image + '" alt="' + item.title.replace(/"/g, '&quot;') + '">' +
           '</a>';
         thumbList.appendChild(li);
