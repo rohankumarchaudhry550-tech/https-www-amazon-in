@@ -274,7 +274,8 @@
       display: none;
     }
 
-    #nav-main-sub a {
+    #nav-main-sub a,
+    #nav-main-sub button.nav-all-btn {
       color: #ffffff;
       font-size: 14px;
       padding: 5px 9px;
@@ -284,9 +285,15 @@
       display: inline-flex;
       align-items: center;
       gap: 5px;
+      background: transparent;
+      cursor: pointer;
+      font-family: inherit;
+      line-height: 1.2;
+      flex-shrink: 0;
     }
 
-    #nav-main-sub a:hover {
+    #nav-main-sub a:hover,
+    #nav-main-sub button.nav-all-btn:hover {
       border-color: #ffffff;
       color: #ffffff;
       text-decoration: none;
@@ -332,6 +339,165 @@
       font-weight: 500;
     }
 
+    /* Amazon Slide-Out Hamburger Drawer (Mobile + Desktop) */
+    .amz-drawer-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.72);
+      z-index: 99999;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s ease;
+    }
+
+    .amz-drawer-overlay.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .amz-drawer-panel {
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      width: min(80vw, 320px);
+      background: #ffffff;
+      z-index: 100000;
+      display: flex;
+      flex-direction: column;
+      transform: translateX(-102%);
+      transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+      box-shadow: 4px 0 20px rgba(0, 0, 0, 0.45);
+      font-family: "Amazon Ember", Arial, sans-serif;
+    }
+
+    .amz-drawer-overlay.open .amz-drawer-panel {
+      transform: translateX(0);
+    }
+
+    .amz-drawer-close {
+      position: fixed;
+      top: 18px;
+      left: calc(min(80vw, 320px) + 14px);
+      width: 34px;
+      height: 34px;
+      background: transparent;
+      border: none;
+      color: #ffffff;
+      font-size: 30px;
+      line-height: 1;
+      font-weight: 300;
+      cursor: pointer;
+      padding: 0;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 100001;
+    }
+
+    .amz-drawer-overlay.open .amz-drawer-close {
+      display: inline-flex;
+    }
+
+    .amz-drawer-header {
+      background: #232f3e;
+      color: #ffffff;
+      padding: 14px 20px 18px;
+      flex-shrink: 0;
+    }
+
+    .amz-drawer-acct-row {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      margin-bottom: 6px;
+    }
+
+    .amz-drawer-acct-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      color: #ffffff !important;
+      text-decoration: none !important;
+      font-size: 13.5px;
+      font-weight: 500;
+    }
+
+    .amz-drawer-browse-sm {
+      font-size: 16px;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.15;
+    }
+
+    .amz-drawer-browse-lg {
+      font-size: 25px;
+      font-weight: 400;
+      color: #ffffff;
+      line-height: 1.15;
+      letter-spacing: -0.2px;
+    }
+
+    .amz-drawer-body {
+      flex: 1;
+      overflow-y: auto;
+      background: #ffffff;
+      color: #0f1111;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .amz-drawer-home {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 20px;
+      font-size: 18px;
+      font-weight: 700;
+      color: #0f1111 !important;
+      text-decoration: none !important;
+      border-bottom: 5px solid #d5dbdb;
+    }
+
+    .amz-drawer-home:hover {
+      background: #f3f3f3;
+      color: #0f1111 !important;
+      text-decoration: none !important;
+    }
+
+    .amz-drawer-section {
+      padding: 10px 0 8px;
+      border-bottom: 5px solid #d5dbdb;
+    }
+
+    .amz-drawer-section:last-child {
+      border-bottom: none;
+      padding-bottom: 24px;
+    }
+
+    .amz-drawer-heading {
+      font-size: 18px;
+      font-weight: 700;
+      color: #0f1111;
+      padding: 10px 20px 8px;
+    }
+
+    .amz-drawer-item {
+      display: block;
+      padding: 13px 20px;
+      font-size: 15px;
+      font-weight: 400;
+      color: #111111 !important;
+      text-decoration: none !important;
+      line-height: 1.3;
+    }
+
+    .amz-drawer-item:hover,
+    .amz-drawer-item:active {
+      background: #eaeded;
+      color: #111111 !important;
+      text-decoration: none !important;
+    }
+
     /* Mobile-only Amazon Header (hidden on desktop) */
     #nav-mobile {
       display: none;
@@ -368,8 +534,8 @@
         display: inline-flex;
         flex-direction: column;
         justify-content: space-between;
-        width: 20px;
-        height: 14px;
+        width: 22px;
+        height: 15px;
         cursor: pointer;
         padding: 0;
         background: none;
@@ -378,7 +544,7 @@
 
       .mob-hamburger span {
         display: block;
-        width: 20px;
+        width: 22px;
         height: 2px;
         background: #ffffff;
         border-radius: 1px;
@@ -505,14 +671,22 @@
         display: none;
       }
 
-      .mob-links-row a {
+      .mob-links-row a,
+      .mob-links-row button.mob-cat-btn {
         color: #ffffff !important;
         font-size: 14px;
         font-weight: 500;
         text-decoration: none !important;
         display: inline-flex;
         flex-direction: column;
+        align-items: flex-start;
         line-height: 1.15;
+        background: transparent;
+        border: none;
+        padding: 0;
+        cursor: pointer;
+        font-family: inherit;
+        flex-shrink: 0;
       }
 
       .mob-cat-sub {
@@ -999,7 +1173,7 @@
     </div>
 
     <div id="nav-main-sub">
-      <a href="../../../your-orders/"><span class="hm-icon"></span><strong>All</strong></a>
+      <button type="button" class="nav-all-btn" data-amz-drawer-open="true" aria-label="Open All Categories Menu"><span class="hm-icon"></span><strong>All</strong></button>
       <a href="../../../apay-products/gc/claimCode/" class="nav-alexa-pill"><span class="alexa-blue">alexa</span><span class="alexa-sub">for shopping</span></a>
       <a href="../../../apay-products/gc/claimCode/">Gift Cards</a>
       <a href="../../../apay-products/gc/claimCode/">Today's Deals</a>
@@ -1010,6 +1184,7 @@
       <a href="https://www.amazon.in/gp/history?ref_=nav_cs_timeline">Browsing History<span class="nav-arrow-sm"></span></a>
       <a href="https://www.amazon.in/mobile-phones/b/?ie=UTF8&node=1389401031">Mobiles</a>
       <a href="../../../your-orders/">Buy Again</a>
+      <a href="../../../your-orders/returns/">Returns</a>
       <a href="https://www.amazon.in/gp/help/customer/display.html?nodeId=200507590">Customer Service</a>
     </div>
 
@@ -1017,9 +1192,9 @@
     <div id="nav-mobile">
       <div class="mob-top-row">
         <div class="mob-left">
-          <a href="../../../your-orders/" class="mob-hamburger" aria-label="Menu">
+          <button type="button" class="mob-hamburger" data-amz-drawer-open="true" aria-label="Open Menu">
             <span></span><span></span><span></span>
-          </a>
+          </button>
           <a href="../../../your-orders/" class="mob-logo" aria-label="Amazon.in">
             <span class="nav-logo-sprite"></span>
             <span class="nav-logo-locale">.in</span>
@@ -1058,14 +1233,17 @@
       </div>
 
       <div class="mob-links-row">
-        <a href="../../../your-orders/"><span class="mob-cat-sub">Shop By</span><strong>Category</strong></a>
+        <button type="button" class="mob-cat-btn" data-amz-drawer-open="true"><span class="mob-cat-sub">Shop By</span><strong>Category</strong></button>
         <a href="../../../apay-products/gc/claimCode/">Deals</a>
         <a href="../../../apay-products/gc/claimCode/">Gift Cards</a>
         <a href="../../../apay-products/gc/claimCode/">Amazon Pay</a>
         <a href="../../../apay-products/gc/claimCode/">Coupons</a>
         <a href="../../../your-orders/">Orders</a>
+        <a href="../../../your-orders/returns/">Returns</a>
         <a href="../../../your-orders/">Buy Again</a>
         <a href="https://www.amazon.in/fresh?ref_=nav_cs_fresh">Fresh</a>
+        <a href="https://www.amazon.in/gp/browse.html?node=2454178031">Grocery &amp; Gourmet Foods</a>
+        <a href="https://www.amazon.in/gp/history?ref_=nav_cs_timeline">Browsing History</a>
         <a href="https://www.amazon.in/mobile-phones/b/?ie=UTF8&node=1389401031">Mobiles</a>
         <a href="https://www.amazon.in/b/?node=2838698031">Sell</a>
         <a href="https://www.amazon.in/gp/help/customer/display.html?nodeId=200507590">Customer Service</a>
@@ -1082,6 +1260,103 @@
         <a href="https://www.amazon.in/prime?ref_=nav_cs_primelink_nonmember" class="mob-prime-btn">Join Prime</a>
       </div>
     </div>
+
+    <!-- AMAZON HAMBURGER SLIDE-OUT DRAWER (PHONE + DESKTOP) -->
+    <div id="amzDrawerOverlay" class="amz-drawer-overlay" aria-hidden="true">
+      <nav class="amz-drawer-panel" role="dialog" aria-modal="true" aria-label="Browse Amazon Menu">
+        <div class="amz-drawer-header">
+          <div class="amz-drawer-acct-row">
+            <a href="https://www.amazon.in/gp/css/homepage.html?ref_=nav_youraccount_btn" class="amz-drawer-acct-link">
+              <span>Your Account</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8">
+                <circle cx="12" cy="8" r="4"></circle>
+                <path d="M4 20c0-3.5 3.6-6 8-6s8 2.5 8 6"></path>
+              </svg>
+            </a>
+          </div>
+          <div class="amz-drawer-browse-sm">Browse</div>
+          <div class="amz-drawer-browse-lg">Amazon</div>
+        </div>
+
+        <div class="amz-drawer-body">
+          <a href="https://www.amazon.in/?ref_=navm_em_home" class="amz-drawer-home">
+            <span>Amazon Home</span>
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#0f1111" stroke-width="1.9" stroke-linejoin="round">
+              <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5z"></path>
+            </svg>
+          </a>
+
+          <div class="amz-drawer-section">
+            <div class="amz-drawer-heading">Trending</div>
+            <a href="https://www.amazon.in/gp/bestsellers/?ref_=nav_em_cs_bestsellers_0_1_1_2" class="amz-drawer-item">Bestsellers</a>
+            <a href="https://www.amazon.in/gp/new-releases/?ref_=nav_em_cs_newreleases_0_1_1_3" class="amz-drawer-item">New Releases</a>
+          </div>
+
+          <div class="amz-drawer-section">
+            <div class="amz-drawer-heading">Top Categories for You</div>
+            <a href="https://www.amazon.in/Home-Kitchen/b/?ie=UTF8&node=976442031&ref_=navm_em_nav_em_all_hk_0_1_1_4" class="amz-drawer-item">Home &amp; Kitchen</a>
+            <a href="https://www.amazon.in/Health-Personal-Care/b/?ie=UTF8&node=1350384031&ref_=navm_em_nav_em_all_hpc_0_1_1_5" class="amz-drawer-item">Health &amp; Household Supplies</a>
+            <a href="https://www.amazon.in/beauty/b/?ie=UTF8&node=1355016031&ref_=navm_em_nav_em_all_beauty_0_1_1_6" class="amz-drawer-item">Beauty</a>
+            <a href="https://www.amazon.in/Clothing-accessories/b/?ie=UTF8&node=1571271031&ref_=navm_em_nav_em_all_fashion_0_1_1_7" class="amz-drawer-item">Apparel</a>
+            <a href="https://www.amazon.in/gp/site-directory?ref_=navm_em_all_cats" class="amz-drawer-item">See All Categories</a>
+          </div>
+
+          <div class="amz-drawer-section">
+            <div class="amz-drawer-heading">Programs &amp; Features</div>
+            <a href="../../../apay-products/gc/claimCode/" class="amz-drawer-item">Today's Deals</a>
+            <a href="https://www.amazon.in/bazaar" class="amz-drawer-item">Amazon Bazaar</a>
+            <a href="https://www.amazon.in/business?ref_=navm_em_nav_em_all_ab_0_1_1_10" class="amz-drawer-item">Amazon Business</a>
+            <a href="../../../apay-products/gc/claimCode/" class="amz-drawer-item">Amazon Pay</a>
+            <a href="https://www.amazon.in/b/?ie=UTF8&node=10894223031" class="amz-drawer-item">Amazon Launchpad</a>
+            <a href="https://www.amazon.in/b/?ie=UTF8&node=1661657031" class="amz-drawer-item">Handloom and Handicrafts</a>
+            <a href="https://www.amazon.in/b/?ie=UTF8&node=14311884031" class="amz-drawer-item">Amazon Saheli</a>
+            <a href="https://www.amazon.in/b/?ie=UTF8&node=14021393031" class="amz-drawer-item">Amazon Custom</a>
+            <a href="https://www.amazon.in/prime?ref_=nav_cs_primelink_nonmember" class="amz-drawer-item">Try Prime</a>
+            <a href="https://www.amazon.in/b/?ie=UTF8&node=17292451031" class="amz-drawer-item">Buy more, Save more</a>
+            <a href="https://www.amazon.in/b/?node=2838698031" class="amz-drawer-item">Sell on Amazon</a>
+            <a href="https://www.amazon.in/b/?ie=UTF8&node=14605629031" class="amz-drawer-item">International Brands</a>
+          </div>
+
+          <div class="amz-drawer-section">
+            <div class="amz-drawer-heading">Orders &amp; Settings</div>
+            <a href="../../../your-orders/" class="amz-drawer-item">Your Orders</a>
+            <a href="../../../your-orders/returns/" class="amz-drawer-item">Returns &amp; Refunds</a>
+            <a href="../../../apay-products/gc/claimCode/" class="amz-drawer-item">Gift Cards &amp; Coupons</a>
+            <a href="https://www.amazon.in/gp/help/customer/display.html?nodeId=200507590" class="amz-drawer-item">Customer Service</a>
+          </div>
+        </div>
+      </nav>
+      <button type="button" id="amzDrawerClose" class="amz-drawer-close" aria-label="Close menu">&times;</button>
+    </div>
+
+    <script>
+      (function () {
+        var overlay = document.getElementById("amzDrawerOverlay");
+        var closeBtn = document.getElementById("amzDrawerClose");
+        if (!overlay) return;
+        function openDrawer(e) {
+          if (e) e.preventDefault();
+          overlay.classList.add("open");
+          overlay.setAttribute("aria-hidden", "false");
+          document.body.style.overflow = "hidden";
+        }
+        function closeDrawer() {
+          overlay.classList.remove("open");
+          overlay.setAttribute("aria-hidden", "true");
+          document.body.style.overflow = "";
+        }
+        document.querySelectorAll("[data-amz-drawer-open]").forEach(function (el) {
+          el.addEventListener("click", openDrawer);
+        });
+        if (closeBtn) closeBtn.addEventListener("click", closeDrawer);
+        overlay.addEventListener("click", function (e) {
+          if (e.target === overlay) closeDrawer();
+        });
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape" && overlay.classList.contains("open")) closeDrawer();
+        });
+      })();
+    </script>
   </header>
 
   <!-- MAIN AMAZON ADD A GIFT CARD PAGE -->
