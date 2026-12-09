@@ -37,9 +37,10 @@
       padding: 0;
     }
 
-    /* ================= AMAZON NAVBAR ================= */
+    /* ================= AMAZON DESKTOP + MOBILE NAVBAR ================= */
     #navbar-main {
       width: 100%;
+      font-family: "Amazon Ember", Arial, sans-serif;
     }
 
     #nav-belt {
@@ -329,6 +330,221 @@
       color: #111111;
       font-size: 12px;
       font-weight: 500;
+    }
+
+    /* Mobile-only Amazon Header (hidden on desktop) */
+    #nav-mobile {
+      display: none;
+    }
+
+    @media (max-width: 780px) {
+      #nav-belt,
+      #nav-main-sub {
+        display: none !important;
+      }
+
+      #nav-mobile {
+        display: block;
+        width: 100%;
+        background: #232f3e;
+        color: #ffffff;
+      }
+
+      .mob-top-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 8px 10px 6px;
+        height: 48px;
+      }
+
+      .mob-left {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .mob-hamburger {
+        display: inline-flex;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 20px;
+        height: 14px;
+        cursor: pointer;
+        padding: 0;
+        background: none;
+        border: none;
+      }
+
+      .mob-hamburger span {
+        display: block;
+        width: 20px;
+        height: 2px;
+        background: #ffffff;
+        border-radius: 1px;
+      }
+
+      .mob-logo {
+        display: inline-flex;
+        align-items: center;
+        color: #ffffff !important;
+        text-decoration: none !important;
+      }
+
+      .mob-logo .nav-logo-sprite {
+        width: 82px;
+        height: 26px;
+        background-size: 295px auto;
+        background-position: -8px -43px;
+        margin-top: 4px;
+      }
+
+      .mob-logo .nav-logo-locale {
+        font-size: 12px;
+        margin-top: -2px;
+      }
+
+      .mob-right {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .mob-user-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+        color: #ffffff !important;
+        font-size: 13px;
+        text-decoration: none !important;
+      }
+
+      .mob-cart-link {
+        position: relative;
+        display: inline-flex;
+        align-items: center;
+        color: #ffffff !important;
+        text-decoration: none !important;
+      }
+
+      .mob-cart-count {
+        position: absolute;
+        top: -4px;
+        left: 12px;
+        color: #f08804;
+        font-size: 14px;
+        font-weight: 700;
+        line-height: 1;
+      }
+
+      .mob-search-row {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        padding: 4px 10px 8px;
+      }
+
+      .mob-search-form {
+        flex: 1;
+        display: flex;
+        height: 40px;
+        background: #ffffff;
+        border-radius: 8px;
+        overflow: hidden;
+      }
+
+      .mob-search-input {
+        flex: 1;
+        border: none;
+        padding: 0 12px;
+        font-size: 15px;
+        color: #111111;
+        outline: none;
+        min-width: 0;
+      }
+
+      .mob-search-btn {
+        width: 44px;
+        border: none;
+        background: #febd69;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        border-radius: 8px;
+      }
+
+      .mob-alexa-btn {
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        background: #ffffff;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        color: #00a8e1 !important;
+        font-weight: 800;
+        font-size: 20px;
+        text-decoration: none !important;
+        flex-shrink: 0;
+      }
+
+      .mob-links-row {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        padding: 2px 12px 9px;
+        overflow-x: auto;
+        white-space: nowrap;
+        scrollbar-width: none;
+      }
+
+      .mob-links-row::-webkit-scrollbar {
+        display: none;
+      }
+
+      .mob-links-row a {
+        color: #ffffff !important;
+        font-size: 14px;
+        font-weight: 500;
+        text-decoration: none !important;
+        display: inline-flex;
+        flex-direction: column;
+        line-height: 1.15;
+      }
+
+      .mob-cat-sub {
+        font-size: 11px;
+        font-weight: 400;
+        color: #dddddd;
+      }
+
+      .mob-glow-row {
+        background: #37475a;
+        padding: 8px 12px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        font-size: 13px;
+      }
+
+      .mob-glow-left {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        color: #ffffff !important;
+        text-decoration: none !important;
+      }
+
+      .mob-prime-btn {
+        background: #0073ea;
+        color: #ffffff !important;
+        font-size: 12px;
+        font-weight: 700;
+        padding: 4px 12px;
+        border-radius: 999px;
+        text-decoration: none !important;
+      }
     }
 
     /* ================= YOUR ORDERS MAIN PAGE ================= */
@@ -743,8 +959,9 @@
 </head>
 <body>
   <header id="navbar-main">
+    <!-- DESKTOP NAVBAR -->
     <div id="nav-belt">
-      <a href="https://www.amazon.in/ref=nav_logo" id="nav-logo-sprites" class="nav-a" aria-label="Amazon.in">
+      <a href="../../your-orders/" id="nav-logo-sprites" class="nav-a" aria-label="Amazon.in">
         <span class="nav-logo-sprite"></span>
         <span class="nav-logo-locale">.in</span>
       </a>
@@ -763,9 +980,9 @@
             <select id="searchDropdownBox" name="url" aria-label="Search in">
               <option value="search-alias=todays-deals" selected>Deals</option>
               <option value="search-alias=aps">All Categories</option>
+              <option value="search-alias=gift-cards">Gift Cards</option>
               <option value="search-alias=kitchen">Home &amp; Kitchen</option>
               <option value="search-alias=appliances">Appliances</option>
-              <option value="search-alias=shoes">Shoes &amp; Handbags</option>
               <option value="search-alias=electronics">Electronics</option>
             </select>
           </div>
@@ -809,11 +1026,11 @@
     </div>
 
     <div id="nav-main-sub">
-      <a href="https://www.amazon.in/gp/site-directory?ref_=nav_em_js_disabled"><span class="hm-icon"></span><strong>All</strong></a>
-      <a href="https://www.amazon.in/b?node=14172468031" class="nav-alexa-pill"><span class="alexa-blue">alexa</span><span class="alexa-sub">for shopping</span></a>
+      <a href="../../your-orders/"><span class="hm-icon"></span><strong>All</strong></a>
+      <a href="../../apay-products/gc/claimCode/" class="nav-alexa-pill"><span class="alexa-blue">alexa</span><span class="alexa-sub">for shopping</span></a>
       <a href="../../apay-products/gc/claimCode/">Gift Cards</a>
-      <a href="https://www.amazon.in/deals?ref_=nav_cs_gb">Today's Deals</a>
-      <a href="https://www.amazon.in/coupons?ref_=nav_cs_coupons">Coupons</a>
+      <a href="../../apay-products/gc/claimCode/">Today's Deals</a>
+      <a href="../../apay-products/gc/claimCode/">Coupons</a>
       <a href="https://www.amazon.in/fresh?ref_=nav_cs_fresh">Fresh</a>
       <a href="https://www.amazon.in/gp/browse.html?node=2454178031">Grocery &amp; Gourmet Foods</a>
       <a href="../../apay-products/gc/claimCode/">Amazon Pay</a>
@@ -821,6 +1038,70 @@
       <a href="https://www.amazon.in/mobile-phones/b/?ie=UTF8&node=1389401031">Mobiles</a>
       <a href="../../your-orders/">Buy Again</a>
       <a href="https://www.amazon.in/gp/help/customer/display.html?nodeId=200507590">Customer Service</a>
+    </div>
+
+    <!-- MOBILE NAVBAR (MATCHES AMAZON.IN PHONE UI) -->
+    <div id="nav-mobile">
+      <div class="mob-top-row">
+        <div class="mob-left">
+          <a href="../../your-orders/" class="mob-hamburger" aria-label="Menu">
+            <span></span><span></span><span></span>
+          </a>
+          <a href="../../your-orders/" class="mob-logo" aria-label="Amazon.in">
+            <span class="nav-logo-sprite"></span>
+            <span class="nav-logo-locale">.in</span>
+          </a>
+        </div>
+        <div class="mob-right">
+          <a href="../../your-orders/" class="mob-user-link">
+            <span>Rohan &rsaquo;</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8">
+              <circle cx="12" cy="8" r="4"></circle>
+              <path d="M4 20c0-3.5 3.6-6 8-6s8 2.5 8 6"></path>
+            </svg>
+          </a>
+          <a href="https://www.amazon.in/gp/cart/view.html?ref_=nav_cart" class="mob-cart-link" aria-label="Cart">
+            <span class="mob-cart-count">0</span>
+            <svg width="30" height="24" viewBox="0 0 36 28" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 5h5l4 14h16l3-9"></path>
+              <circle cx="13" cy="24" r="2.2" fill="#ffffff"></circle>
+              <circle cx="25" cy="24" r="2.2" fill="#ffffff"></circle>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="mob-search-row">
+        <form class="mob-search-form" action="https://www.amazon.in/s/ref=nb_sb_noss" method="GET" role="search">
+          <input type="text" class="mob-search-input" name="field-keywords" placeholder="Search Amazon.in" aria-label="Search Amazon.in">
+          <button type="submit" class="mob-search-btn" aria-label="Search">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="2.4">
+              <circle cx="11" cy="11" r="7"></circle>
+              <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+            </svg>
+          </button>
+        </form>
+        <a href="../../apay-products/gc/claimCode/" class="mob-alexa-btn" aria-label="Alexa / Gift Card">a</a>
+      </div>
+
+      <div class="mob-links-row">
+        <a href="../../your-orders/"><span class="mob-cat-sub">Shop By</span><strong>Category</strong></a>
+        <a href="../../apay-products/gc/claimCode/">Deals</a>
+        <a href="../../your-orders/">Orders</a>
+        <a href="../../apay-products/gc/claimCode/">Amazon Pay</a>
+        <a href="https://www.amazon.in/b/?node=2838698031">Sell</a>
+      </div>
+
+      <div class="mob-glow-row">
+        <a href="../../your-orders/" class="mob-glow-left">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          <span>Deliver to 844505 &#9662;</span>
+        </a>
+        <a href="https://www.amazon.in/prime?ref_=nav_cs_primelink_nonmember" class="mob-prime-btn">Join Prime</a>
+      </div>
     </div>
   </header>
   <main class="your-orders-container">
